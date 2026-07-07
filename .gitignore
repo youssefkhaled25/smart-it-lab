@@ -49,3 +49,5 @@ coverage/
 *.zip
 *.tar.gz
 .kiro.rar
+
+.kiro/
